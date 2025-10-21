@@ -73,10 +73,5 @@ Example results:
 
 This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
 
-```
 
----
-
-Хочешь, я тебе ещё сделаю короткую **англоязычную шапку для GitHub-профиля** (1–2 предложения), чтобы этот и будущие проекты выглядели как единое портфолио?
-```
 
